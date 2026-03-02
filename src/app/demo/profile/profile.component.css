@@ -1,0 +1,86 @@
+.profile-page {
+  padding: 30px;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+/* Cards */
+.profile-card,
+.info-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+/* Card body layout */
+.profile-card .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Profile Image */
+.profile-image-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+/* Info Rows */
+.info-row {
+  display: flex;
+  padding: 14px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  flex: 0 0 140px;
+  font-weight: 600;
+  color: #555;
+}
+
+.value {
+  flex: 1;
+  color: #777;
+  word-break: break-word;
+}
+
+/* File input */
+.select-profile-picture {
+  cursor: pointer;
+}
+
+/* Responsive spacing tweak */
+@media (max-width: 768px) {
+  .profile-page {
+    padding: 20px 15px;
+  }
+}
+
+button:disabled {
+  background-color: #d6d6d6 !important;
+  border-color: #d6d6d6 !important;
+  color: #888 !important;
+  cursor: not-allowed;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+
+button.btn-info:not(:disabled):hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}

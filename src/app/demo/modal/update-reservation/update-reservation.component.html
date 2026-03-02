@@ -1,0 +1,74 @@
+<div class="modal fade"
+     #updateReservation
+     id="updateReservation"
+     data-bs-backdrop="static"
+     data-bs-keyboard="false"
+     tabindex="-1">
+
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content cancel-modal">
+
+      <!-- HEADER -->
+      <div class="modal-header border-0 text-center flex-column">
+
+        <div class="cancel-icon mb-3">
+          <i class="fa fa-exclamation-triangle"></i>
+        </div>
+
+        <h4 class="fw-bold mb-0">
+          ยืนยันการยกเลิกคิว
+        </h4>
+
+        <small class="text-muted mt-2">
+          กรุณาเลือกเหตุผลก่อนทำการยกเลิก
+        </small>
+
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body pt-2">
+
+        <div class="reason-wrapper">
+          @for (item of reasonCancelAll; track $index) {
+            <label class="reason-card d-block mb-3" [for]="item.id">
+
+              <input
+                class="d-none"
+                [formControl]="reasonCancelId"
+                type="radio"
+                [value]="item.id"
+                [id]="item.id"
+              >
+
+              <div class="reason-content p-3">
+                {{item.reasonNameTh}}
+              </div>
+
+            </label>
+          }
+        </div>
+
+      </div>
+
+      <!-- FOOTER -->
+      <div class="modal-footer border-0 pt-0">
+
+        <button
+          type="button"
+          class="btn btn-light px-4"
+          (click)="closeModal()">
+          ปิด
+        </button>
+
+        <button
+          type="submit"
+          class="btn btn-danger px-4"
+          (click)="onUpdate()">
+          ยืนยันการยกเลิก
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</div>

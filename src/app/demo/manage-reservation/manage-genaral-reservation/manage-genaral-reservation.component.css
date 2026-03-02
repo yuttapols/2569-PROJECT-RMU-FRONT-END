@@ -1,0 +1,127 @@
+/* =========================
+   CARD หลัก
+========================= */
+.order-card {
+  background: linear-gradient(160deg, #141414, #1f1f1f) !important;
+  border-radius: 20px;
+  padding: 35px !important;
+  border: 1px solid rgba(255, 80, 0, 0.25);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  position: relative;
+  overflow: hidden;
+}
+
+/* เส้น highlight ด้านบน */
+.order-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(to right, #ff0000, #ff6a00, #ff0000);
+}
+
+/* =========================
+   หัวข้อ
+========================= */
+.order-card h4 {
+  color: #ff6a00;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   หมายเลขคิวใหญ่
+========================= */
+.order-card .display-1 {
+  font-weight: 900 !important;
+  font-size: 90px;
+  letter-spacing: 5px;
+  background: linear-gradient(45deg, #ff0000, #ff6a00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 8px 25px rgba(255, 80, 0, 0.4);
+}
+
+/* =========================
+   ข้อมูลรอง
+========================= */
+.order-card h3 {
+  color: #dddddd;
+  font-weight: 500;
+}
+
+/* เส้น hr */
+.order-card hr {
+  border-top: 1px solid rgba(255, 106, 0, 0.2);
+}
+
+/* =========================
+   ปุ่ม ยืนยัน
+========================= */
+.btn-9 {
+  background: linear-gradient(45deg, #ff0000, #ff6a00);
+  border: none;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 20px rgba(255, 60, 0, 0.5);
+}
+
+.btn-9:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 80, 0, 0.7);
+}
+
+/* =========================
+   ปุ่ม ไม่แสดงตน
+========================= */
+.btn-10 {
+  background: transparent;
+  border: 2px solid #ff6a00;
+  color: #ff6a00;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.btn-10:hover {
+  background: rgba(255, 106, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* =========================
+   TABLE
+========================= */
+.table {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.table thead {
+  background: linear-gradient(45deg, #ff0000, #ff6a00);
+  color: #fff;
+}
+
+.table th {
+  font-weight: 600;
+  border: none;
+}
+
+.table tbody tr {
+  transition: 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background: #fff4ed;
+}
+
+.table td {
+  vertical-align: middle;
+}

@@ -1,0 +1,110 @@
+.login-container {
+  height: 100vh;
+  background: #111;
+}
+
+/* LEFT PANEL */
+.login-left {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("/assets/images/auth/LOGIN_Bg.jpg")
+      center/cover no-repeat;
+
+  /* 👇 ขยับรูปลง */
+  background-position: center top;
+  position: relative;
+
+  .overlay {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+
+    h1 {
+      font-size: 42px;
+      color: #ff6a00;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #ddd;
+      font-size: 18px;
+    }
+  }
+}
+
+/* RIGHT PANEL */
+.login-right {
+  background: #0f0f0f;
+}
+
+/* CARD */
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px;
+  border-radius: 16px;
+  background: #1a1a1a;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  color: white;
+
+  h2 {
+    color: #ff3c00;
+  }
+}
+
+/* INPUT */
+.custom-input {
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 12px;
+
+  &:focus {
+    background: #111;
+    color: white;
+    border-color: #ff6a00;
+    box-shadow: 0 0 0 0.15rem rgba(255, 106, 0, 0.25);
+  }
+}
+
+/* BUTTON */
+.login-btn {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff6a00, #ff3c00);
+  color: white;
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 25px rgba(255, 60, 0, 0.35);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .login-container {
+    background: linear-gradient(135deg, #111, #000);
+  }
+
+  .login-card {
+    margin: 20px;
+    padding: 30px;
+  }
+}
+
+.swal2-toast {
+  border-radius: 12px !important;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.swal2-toast .swal2-title {
+  font-size: 14px;
+}

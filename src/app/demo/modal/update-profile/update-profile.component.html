@@ -1,0 +1,126 @@
+<div class="modal fade"
+     #updateProfile
+     id="updateProfile"
+     data-bs-backdrop="static"
+     data-bs-keyboard="false"
+     tabindex="-1"
+     aria-hidden="true">
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content custom-modal">
+
+      <!-- HEADER -->
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title fw-bold">
+          <i class="fa fa-user-edit text-info me-2"></i>
+          แก้ไขโปรไฟล์
+        </h5>
+        <button type="button" class="btn-close" (click)="closeModal()"></button>
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body pt-2">
+        <form [formGroup]="updateProfileForm">
+
+          <div class="row g-3">
+
+            <!-- First Name -->
+            <div class="col-md-6">
+              <label class="form-label">First Name</label>
+              <input type="text"
+                     class="form-control"
+                     placeholder="กรอกชื่อ"
+                     formControlName="fristName"
+                     [ngClass]="{ 'is-invalid': submitted && f['fristName'].errors }">
+
+              @if (submitted && f['fristName'].errors) {
+                <div class="invalid-feedback">
+                  @if (f['fristName'].errors['required']) {
+                    <div>* กรุณากรอกชื่อ</div>
+                  }
+                </div>
+              }
+            </div>
+
+            <!-- Last Name -->
+            <div class="col-md-6">
+              <label class="form-label">Last Name</label>
+              <input type="text"
+                     class="form-control"
+                     placeholder="กรอกนามสกุล"
+                     formControlName="lastName"
+                     [ngClass]="{ 'is-invalid': submitted && f['lastName'].errors }">
+
+              @if (submitted && f['lastName'].errors) {
+                <div class="invalid-feedback">
+                  @if (f['lastName'].errors['required']) {
+                    <div>* กรุณากรอกนามสกุล</div>
+                  }
+                </div>
+              }
+            </div>
+
+            <!-- Telephone -->
+            <div class="col-md-6">
+              <label class="form-label">Telephone</label>
+              <input type="text"
+                     class="form-control"
+                     maxlength="10"
+                     placeholder="กรอกเบอร์โทรศัพท์"
+                     formControlName="telephone"
+                     (keypress)="onKeyPress($event)"
+                     [ngClass]="{ 'is-invalid': submitted && f['telephone'].errors }">
+
+              @if (submitted && f['telephone'].errors) {
+                <div class="invalid-feedback">
+                  @if (f['telephone'].errors['required']) {
+                    <div>* กรุณากรอกเบอร์โทรศัพท์</div>
+                  }
+                  @if (f['telephone'].errors['minlength']) {
+                    <div>* กรุณากรอกเบอร์โทรศัพท์ 10 ตัว</div>
+                  }
+                </div>
+              }
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+              <label class="form-label">Email</label>
+              <input type="email"
+                     class="form-control"
+                     placeholder="example@email.com"
+                     formControlName="email"
+                     [ngClass]="{ 'is-invalid': f['email'].errors }">
+
+              @if (f['email'].errors) {
+                <div class="invalid-feedback">
+                  @if (f['email'].errors['pattern']) {
+                    <div>* กรุณากรอก Email ให้ถูกต้อง</div>
+                  }
+                </div>
+              }
+            </div>
+
+          </div>
+
+        </form>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="modal-footer border-0 pt-0">
+        <button type="button"
+                class="btn btn-success px-4"
+                (click)="onUpdate()">
+          <i class="fa fa-save me-1"></i> Save
+        </button>
+
+        <button type="button"
+                class="btn btn-outline-secondary px-4"
+                (click)="closeModal()">
+          <i class="fa fa-times me-1"></i> Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>

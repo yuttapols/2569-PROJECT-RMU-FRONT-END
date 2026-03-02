@@ -1,0 +1,76 @@
+.pig-mai-pee {
+  font-size: 16px;
+  font-weight: 900;
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 6px;
+  text-align: center;
+
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff4d00,
+    #ff9900,
+    #ffcc00
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+
+  text-shadow: 0 0 25px rgba(255, 80, 0, 0.7);
+
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px rgba(255, 60, 0, 0.6);
+  }
+  to {
+    text-shadow: 0 0 35px rgba(255, 120, 0, 0.9);
+  }
+}
+
+.pig-mai-pee-neon {
+  font-size: 16px;
+  font-weight: 800;
+  font-family: Impact, sans-serif;
+  letter-spacing: 8px;
+  text-align: center;
+  color: #ff2a2a;
+
+  text-shadow:
+    0 0 5px #ff0000,
+    0 0 10px #ff0000,
+    0 0 20px #ff0000,
+    0 0 40px #ff4d00,
+    0 0 80px #ff0000;
+
+  animation: flicker 1.5s infinite alternate;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.85; }
+  100% { opacity: 1; }
+}
+
+.pig-mai-pee-3d {
+  font-size: 16px;
+  font-weight: 900;
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 5px;
+  text-align: center;
+  color: #ff3c00;
+
+  text-shadow:
+    2px 2px 0 #000,
+    4px 4px 0 #111,
+    6px 6px 0 #222,
+    8px 8px 15px rgba(0, 0, 0, 0.6);
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}

@@ -1,0 +1,149 @@
+/* ================== Card Style ================== */
+.seo-statustic {
+  background: linear-gradient(135deg, #fff8f0, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+}
+
+/* เส้นคั่น */
+hr.border-danger {
+  border-top: 2px solid #c40000 !important;
+  opacity: 0.2;
+}
+
+/* ================== Header ================== */
+h5.fw-blod,
+h3.fw-blod {
+  font-weight: 700;
+  color: #8b0000;
+}
+
+/* ================== Waiting Text ================== */
+.fa-hourglass-half {
+  color: #c40000;
+}
+
+/* ================== Seat Type Panel ================== */
+.col-md-3.border-end {
+  border-right: 1px solid rgba(196, 0, 0, 0.15) !important;
+  transition: 0.3s;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.col-md-3.border-end:hover {
+  background: #f1df8f;
+  transform: translateY(-3px);
+}
+
+/* ================== Radio ================== */
+.form-check-input:checked {
+  background-color: #c40000;
+  border-color: #c40000;
+}
+
+/* ================== Queue Number ================== */
+h1 {
+  font-size: 64px;
+  font-weight: 900;
+  color: #c40000;
+  letter-spacing: 3px;
+}
+
+/* ================== Buttons ================== */
+.button-19 {
+  background: linear-gradient(135deg, #c40000, #8b0000);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.button-19:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(196, 0, 0, 0.4);
+}
+
+/* Cancel Button */
+.btn-danger {
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 15px;
+  background: linear-gradient(135deg, #dc3545, #b02a37);
+  border: none;
+}
+
+.btn-danger:hover {
+  box-shadow: 0 8px 20px rgba(220, 53, 69, 0.4);
+}
+
+/* ================== Warning Text ================== */
+.text-danger {
+  color: #c40000 !important;
+}
+
+/* ================== Cancel Maximum Screen ================== */
+.bg-c-yellow {
+  background: linear-gradient(135deg, #fff5e6, #fff);
+  border-radius: 20px;
+}
+
+.seat-wrapper {
+  cursor: pointer;
+}
+
+.seat-card {
+  border: 2px solid #eee;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.seat-wrapper:hover .seat-card {
+  border-color: #c40000;
+  background: #fff5f5;
+  transform: translateY(-4px);
+}
+
+/* ตอนถูกเลือก */
+input[type="radio"]:checked + .seat-card {
+  border-color: #c40000;
+  background: #ffeaea;
+  box-shadow: 0 10px 25px rgba(196, 0, 0, 0.2);
+}
+
+/* Card รวม */
+.cancel-card {
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #fff5f5, #ffffff);
+}
+
+/* Icon ใหญ่ */
+.cancel-icon i {
+  font-size: 80px;
+  color: #c40000;
+  opacity: 0.85;
+}
+
+/* เส้นแบ่ง */
+.divider {
+  height: 2px;
+  width: 60px;
+  background: #c40000;
+  margin: auto;
+  opacity: 0.3;
+  border-radius: 10px;
+}
+
+/* หัวข้อ */
+.cancel-card h3 {
+  line-height: 1.6;
+}
+
+/* ข้อความรอง */
+.cancel-card p {
+  margin-bottom: 0;
+}

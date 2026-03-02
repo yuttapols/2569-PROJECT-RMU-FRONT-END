@@ -1,0 +1,97 @@
+<div class="container-fluid profile-page">
+  <div class="row g-4 align-items-stretch">
+
+    <!-- LEFT PANEL : PROFILE -->
+    <div class="col-xl-4 col-lg-5 col-md-12">
+      <div class="card profile-card h-100">
+        <div class="card-body text-center">
+
+          <!-- Profile Image -->
+          <div class="profile-image-wrapper">
+            <img *ngIf="!imageBlobUrl"
+                 src="assets/images/user/non-profile.png"
+                 class="rounded-circle profile-image"
+                 alt="Profile">
+
+            <img *ngIf="imageBlobUrl"
+                 [src]="imageBlobUrl"
+                 class="rounded-circle profile-image"
+                 alt="Profile">
+          </div>
+
+          <!-- Upload Section -->
+          <div class="input-group mt-3">
+            <input id="fileInput"
+                   type="file"
+                   accept="image/png, image/gif, image/jpeg"
+                   #fileInput
+                   (change)="onFileChanged($event)"
+                   class="form-control select-profile-picture">
+
+            <button class="btn btn-info"
+                    [disabled]="updateFlag == true"
+                    (click)="uploadImageProfile()">
+              <i class="fa fa-upload"></i>
+            </button>
+          </div>
+
+          <!-- Name / Role -->
+          <div class="mt-4">
+            <h4 class="text-uppercase mb-1">{{ fullName }}</h4>
+            <p class="text-secondary text-uppercase mb-0">{{ roleName }}</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL : USER INFO -->
+    <div class="col-xl-8 col-lg-7 col-md-12">
+      <div class="card info-card h-100">
+        <div class="card-body">
+
+          <div class="info-row">
+            <div class="label">No.</div>
+            <div class="value">
+              {{ null != userDtData ? userDtData.customerNo : '-' }}
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="label">Full Name</div>
+            <div class="value">
+              {{ fullName }}
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="label">Email</div>
+            <div class="value">
+              {{ null != userDtData ? userDtData.email : '-' }}
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="label">Phone</div>
+            <div class="value">
+              {{ null != userDtData ? (userDtData.telephone | telephonePipe) : '-' }}
+            </div>
+          </div>
+
+          <!-- Edit Button -->
+          <div class="text-end mt-4">
+            <button class="btn btn-info"
+                    (click)="openModal()">
+              <i class="fa fa-pencil-alt"></i> Edit Profile
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Update Profile Component -->
+  <app-update-profile></app-update-profile>
+</div>

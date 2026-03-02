@@ -1,0 +1,97 @@
+@if (!isAdmin) {
+  <div class="row g-4 dashboard-section">
+
+    @for (card of cards; track card) {
+      <div class="col-xl-6 col-md-12">
+        <app-card [hidHeader]="true" cardClass="{{ card.background }} order-card dashboard-card">
+          <h6 class="card-title">{{ card.title }}</h6>
+
+          <h2 class="card-number">
+            <i class="feather {{ card.icon }}"></i>
+            <span>{{ card.number }}</span>
+          </h2>
+
+          <p class="card-text">
+            {{ card.text }}
+            <span>{{ card.no }}</span>
+          </p>
+        </app-card>
+      </div>
+    }
+
+    <div class="col-12">
+      <hr class="dashboard-divider">
+    </div>
+
+    <!-- @for (card of pages; track card) {
+      <div class="col-xl-6 col-md-12">
+        <app-card [hidHeader]="true" cardClass="{{ card.background }} order-card dashboard-card">
+
+          <h6 class="card-title text-end">{{ card.title }}</h6>
+
+          <h2 class="card-number text-end">
+            <span>{{ card.number }}</span>
+            <i class="feather {{ card.icon }}"></i>
+          </h2>
+
+          <div class="text-center mt-3">
+            <button [routerLink]="[card.link]" class="button button--pen go-button">
+              <div class="button__wrapper">
+                <span class="button__text">GO!</span>
+              </div>
+
+              <div class="characterBox">
+                <div class="character wakeup">
+                  <div class="character__face"></div>
+                  <div class="charactor__face2"></div>
+                </div>
+                <div class="character wakeup">
+                  <div class="character__face"></div>
+                  <div class="charactor__face2"></div>
+                </div>
+                <div class="character">
+                  <div class="character__face"></div>
+                  <div class="charactor__face2"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <p class="card-text text-end">
+            {{ card.text }}
+            <span>{{ card.no }}</span>
+          </p>
+
+        </app-card>
+      </div>
+    } -->
+
+  </div>
+}
+
+@if (isAdmin) {
+  <div class="row g-4 dashboard-section">
+
+    @for (card of cards; track card) {
+      <div class="col-xl-6 col-md-12">
+        <app-card [hidHeader]="true" cardClass="{{ card.background }} order-card dashboard-card">
+          <h6 class="card-title">{{ card.title }}</h6>
+
+          <h2 class="card-number">
+            <i class="feather {{ card.icon }}"></i>
+            <span>{{ card.number }}</span>
+          </h2>
+
+          <p class="card-text">
+            {{ card.text }}
+            <span>{{ card.no }}</span>
+          </p>
+        </app-card>
+      </div>
+    }
+    <div class="col-12">
+      <hr class="dashboard-divider">
+    </div>
+
+  </div>
+}

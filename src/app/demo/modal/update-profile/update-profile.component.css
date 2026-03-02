@@ -1,0 +1,47 @@
+/* Modal styling */
+.custom-modal {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Header spacing */
+.modal-header {
+  padding: 20px 24px 0 24px;
+}
+
+/* Body spacing */
+.modal-body {
+  padding: 10px 24px 20px 24px;
+}
+
+/* Footer spacing */
+.modal-footer {
+  padding: 0 24px 20px 24px;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+/* Validation */
+.invalid-feedback {
+  font-size: 13px;
+}
+
+/* Buttons */
+.modal-footer .btn {
+  border-radius: 10px;
+  min-width: 110px;
+}
