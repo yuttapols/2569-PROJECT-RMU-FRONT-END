@@ -1,0 +1,77 @@
+<div class="modal fade"
+     #addStudent
+     id="addStudent"
+     data-bs-backdrop="static"
+     data-bs-keyboard="false"
+     tabindex="-1"
+     aria-hidden="true">
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content custom-modal">
+
+      <!-- HEADER -->
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title fw-bold">
+          <i class="fa fa-user-edit text-info me-2"></i>
+          เพิ่มนักศึกษา
+        </h5>
+        <button type="button" class="btn-close" (click)="closeModal()"></button>
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body pt-2">
+        <form [formGroup]="form">
+
+          <div class="row g-3">
+
+            <!-- First Name -->
+            <div class="col-md-6">
+              <label class="form-label">First Name</label>
+              <input type="text"
+                     class="form-control"
+                     placeholder="กรอกชื่อ"
+                     formControlName="fristName"
+                     [ngClass]="{ 'is-invalid': submitted && form.get('fristName')?.errors }">
+            </div>
+
+            <!-- Last Name -->
+            <div class="col-md-6">
+              <label class="form-label">Last Name</label>
+              <input type="text"
+                     class="form-control"
+                     placeholder="กรอกนามสกุล"
+                     formControlName="lastName"
+                     [ngClass]="{ 'is-invalid': submitted && form.get('lastName')?.errors }">
+            </div>
+
+            <!-- Telephone -->
+            <div class="col-md-6">
+              <label class="form-label">Telephone</label>
+              <input type="text"
+                     class="form-control"
+                     placeholder="กรอกอายุ"
+                     formControlName="age">
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="modal-footer border-0 pt-0">
+        <button type="button"
+                class="btn btn-success px-4"
+                (click)="onSave()">
+          <i class="fa fa-save me-1"></i> Save
+        </button>
+
+        <button type="button"
+                class="btn btn-outline-secondary px-4"
+                (click)="closeModal()">
+          <i class="fa fa-times me-1"></i> Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>

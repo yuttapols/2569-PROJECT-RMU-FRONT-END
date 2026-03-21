@@ -40,5 +40,11 @@ export const CALL_SERVICE = {
         UPDATE_REV : "/reservation/updateRev",
     },REPORT:{
       DOWNLOAD_EXCEL_RESERVATION : "/report/reservation/download/excel",
+  },STUDENT:{
+    GETALL : "/calculate/getAllStudents",
+    GET_BYID : "/student/getById",
+    SAVE_STUDENT : "/student/save",
+    DEL_STUDENT : "/student/delete",
+    UPDATE_STUDENT : "/student/update",
   }
 };

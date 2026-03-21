@@ -65,6 +65,10 @@ const routes: Routes = [
         loadComponent: () => import('./demo/profile/profile.component')
       },
       {
+        path: 'student',
+        loadComponent: () => import('./demo/student/student.component')
+      },
+      {
         path: 'genaral-customer',
         loadComponent: () => import('./demo/manage/customers/genaral-customer/genaral-customer.component')
       },

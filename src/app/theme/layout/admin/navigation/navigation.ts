@@ -77,6 +77,42 @@ export const NavigationItems: NavigationItem[] = [
     ]
   },
   {
+    id: 'student',
+    title: 'Student',
+    type: 'group',
+    icon: 'icon-group',
+    role: APP.ROLE_ALL,
+    children: [
+      {
+        id: 'student',
+        title: 'นักศึกษา',
+        type: 'item',
+        url: '/student',
+        icon: 'feather icon-user',
+        // target: true,
+        breadcrumbs: true
+      },
+      // {
+      //   id: 'signup',
+      //   title: 'Sign up',
+      //   type: 'item',
+      //   url: '/auth/signup',
+      //   icon: 'feather icon-at-sign',
+      //   target: true,
+      //   breadcrumbs: false
+      // },
+      // {
+      //   id: 'signin',
+      //   title: 'Sign in',
+      //   type: 'item',
+      //   url: '/auth/signin',
+      //   icon: 'feather icon-log-in',
+      //   target: true,
+      //   breadcrumbs: false
+      // }
+    ]
+  },
+  {
     id: 'ui-component',
     title: 'Reservation',
     type: 'group',
